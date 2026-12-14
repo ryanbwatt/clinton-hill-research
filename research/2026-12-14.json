@@ -1,0 +1,1316 @@
+{
+  "sources": {
+    "streeteasy": "ok",
+    "zillow": "ok",
+    "craigslist": "ok",
+    "renthop": "search page did not return Clinton Hill results without browser",
+    "corcoran": "search page JS-rendered, no results returned"
+  },
+  "listings": [
+    {
+      "address": "30 Lefferts Pl",
+      "unit": "4A",
+      "price": 4365,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": 1930,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/30-lefferts-place-brooklyn/4a"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/30-Lefferts-Pl-4A-Brooklyn-NY-11238/466455899_zpid/"
+        }
+      ],
+      "contact_name": "NOVO Living LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Available now. Pets allowed (type not stated). 3-story, 8-unit building. Price drop $128 on 12/11/26."
+    },
+    {
+      "address": "82 Clinton Ave",
+      "unit": "3A",
+      "price": 6162,
+      "net_effective": null,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/82-clinton-avenue-brooklyn/3a"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/82-Clinton-Ave-3A-Brooklyn-NY-11205/2055465325_zpid/"
+        }
+      ],
+      "contact_name": "NOVO Living LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Four-family home. Floor-through. Heat included. Pets allowed (type not stated). Available now."
+    },
+    {
+      "address": "470 Classon Ave",
+      "unit": "2A",
+      "price": 4795,
+      "net_effective": 4316,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/470-classon-avenue-brooklyn/2a"
+        }
+      ],
+      "contact_name": "Kai King, NOVO Living LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Three-family home. $4,795 is total monthly price; 1.5 months free on 15-month lease. Pets allowed (type not stated). Available now."
+    },
+    {
+      "address": "470 Classon Ave",
+      "unit": "GARDEN",
+      "price": 7495,
+      "net_effective": 6746,
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "garden",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Private garden/terrace",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/470-classon-avenue-brooklyn/garden"
+        }
+      ],
+      "contact_name": "NOVO Living LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Two-story garden duplex in three-family home. Total monthly price; 1.5 months free on 15-month lease. Available now."
+    },
+    {
+      "address": "7 Lexington Ave",
+      "unit": "7/B",
+      "price": 4520,
+      "net_effective": 3998,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 833,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": 0,
+      "outdoor": "Shared courtyard and roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/7-lexington-avenue-brooklyn/7b"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/7-Lexington-Ave-Brooklyn-NY-11238/123984877_zpid/"
+        }
+      ],
+      "contact_name": "Jeremy Damato, Dalan Rentals",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Three-family home. 1.5 months free on 13-month lease. Photos are of a comparable model unit. Available now."
+    },
+    {
+      "address": "74 Grand Ave",
+      "unit": "3K",
+      "price": 4700,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1000,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": 2007,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "building",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": "Small balcony; shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/74-grand-avenue-brooklyn/3k"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/74-Grand-Ave-3K-Brooklyn-NY-11205/447640729_zpid/"
+        }
+      ],
+      "contact_name": "Dov L., Medrash Realty",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Available 1/18/2027. Virtual doorman, gym, parking. 5-story, 62-unit building."
+    },
+    {
+      "address": "545 Vanderbilt Ave",
+      "unit": "18H",
+      "price": 6250,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared deck, patio, roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/the-axel/18h"
+        }
+      ],
+      "contact_name": "The Axel leasing office, Triumph Property Group",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "The Axel high-rise. Listing shows 2 bed/1 bath; description calls H-line 2BR/2BA. Pets allowed. Pool, gym. Available now."
+    },
+    {
+      "address": "545 Vanderbilt Ave",
+      "unit": "PH2D",
+      "price": 6495,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/the-axel/ph2d"
+        }
+      ],
+      "contact_name": "The Axel leasing office, Triumph Property Group",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "The Axel. Pets allowed. Available now. Open house by appt Mon Dec 14 2-6 PM."
+    },
+    {
+      "address": "545 Vanderbilt Ave",
+      "unit": "20I",
+      "price": 7495,
+      "net_effective": 6558,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared deck, patio, roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/the-axel/20i"
+        }
+      ],
+      "contact_name": "The Axel leasing office, Triumph Property Group",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "The Axel. 2 months free on 16-month lease. Pets allowed. Available now."
+    },
+    {
+      "address": "30 Saint James Pl",
+      "unit": "1",
+      "price": 6500,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1000,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Private backyard",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/30-st-james-place-brooklyn/1"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/30-Saint-James-Pl-1-Brooklyn-NY-11205/466701794_zpid/"
+        },
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-bedroom-apartment-in-clinton/6dPAfs6R6YDKoNjM2EmTC9"
+        }
+      ],
+      "contact_name": "Burton Weaver, Keller Williams NYC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Mixed-use building. Available now. Craigslist post (3BR/2BA, 1,000 ft2, $6,500, 11205, private backyard) has no address; matched by identical specs, verify."
+    },
+    {
+      "address": "249 Willoughby Ave",
+      "unit": "15H",
+      "price": 5995,
+      "net_effective": 5139,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Balcony",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/parish-house/15h"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/249-Willoughby-Ave-APT-15H-Brooklyn-NY-11205/2058001675_zpid/"
+        }
+      ],
+      "contact_name": "Parish House, Corcoran",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Parish House (17 stories). 2 months free on 14-month lease. Pets allowed. Available now."
+    },
+    {
+      "address": "10 Grand Ave",
+      "unit": "707",
+      "price": 5550,
+      "net_effective": 4933,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": "Oversized windows, corner unit",
+      "ceilings": "Loft-like",
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/10-grand-avenue-brooklyn/707"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/10-Grand-Ave-707-Brooklyn-NY-11205/466530290_zpid/"
+        }
+      ],
+      "contact_name": "Ryan Gerard / The Bedrock Team, Compass",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Grand Avenue Lofts, corner unit. 2 months free on 18-month lease. Near Flushing Ave. Available now."
+    },
+    {
+      "address": "108 Downing St",
+      "unit": "2F",
+      "price": 6175,
+      "net_effective": 5881,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "new_dev",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": "Balcony; shared roof",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/the-downing/2f"
+        }
+      ],
+      "contact_name": "Bar Oved, Nolita Group",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "New development with elevator, gym. 1 month free on 21-month lease. Cats and dogs allowed. Available now."
+    },
+    {
+      "address": "125 Lefferts Pl",
+      "unit": "2",
+      "price": 5399,
+      "net_effective": 4949,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": "Corner building, natural light all day",
+      "ceilings": null,
+      "laundry": "building",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Roof rights; shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/125-lefferts-place-brooklyn/2"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/125-Lefferts-Pl-APT-2-Brooklyn-NY-11238/2100896501_zpid/"
+        },
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-great-sunlight-full-baths/eUCZW8r6U8oBEU14z4no6V"
+        }
+      ],
+      "contact_name": "Dave, Unity NY LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "East of Classon Ave (outside strict boundary). 1 month free on 12-month lease. Craigslist post at $4,950 (Lefferts Pl near Classon, 4BR/2BA) uses identical description; matched, verify."
+    },
+    {
+      "address": "531 Myrtle Ave",
+      "unit": "5C",
+      "price": 6000,
+      "net_effective": 5250,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1000,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/529-myrtle-avenue-brooklyn/5c"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/531-Myrtle-Ave-APT-5C-Brooklyn-NY-11205/2060944701_zpid/"
+        }
+      ],
+      "contact_name": "The Osur Team / Hanna Datsko, Living New York",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Listing says rent stabilized. 1.5 months free on 12-month lease. Available 1/7/2027."
+    },
+    {
+      "address": "73 Steuben St",
+      "unit": "4C",
+      "price": 4200,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": 1925,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "unknown",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/73-steuben-street-brooklyn/4c"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/73-Steuben-St-4C-Brooklyn-NY-11205/2076653270_zpid/"
+        }
+      ],
+      "contact_name": "Daniel Pinto / Natalie Sanadaji, The Wize Group",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "4-story, 10-unit building. Near Pratt. Available now."
+    },
+    {
+      "address": "127 Lefferts Pl",
+      "unit": "4H",
+      "price": 5399,
+      "net_effective": 4949,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": "High",
+      "laundry": "building",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared roof",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/127-lefferts-place-brooklyn/4h"
+        }
+      ],
+      "contact_name": "Joseph Kano, Rentopia",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "East of Classon Ave (outside strict boundary). Total monthly price; 1 month free on 12-month lease. Virtual doorman. Available now."
+    },
+    {
+      "address": "127 Lefferts Pl",
+      "unit": "4G",
+      "price": 5399,
+      "net_effective": 4949,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": "High",
+      "laundry": "building",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Roof rights; shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/127-lefferts-place-brooklyn/4g"
+        }
+      ],
+      "contact_name": "Tal Yosef, Rentopia",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "East of Classon Ave (outside strict boundary). 1 month free on 12-month lease. One unit per floor. Available now."
+    },
+    {
+      "address": "356 Lafayette Ave",
+      "unit": "1W",
+      "price": 6700,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": "High",
+      "laundry": "unknown",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Private backyard; terrace",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/356-lafayette-avenue-brooklyn/1w"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/356-Lafayette-Ave-1W-Brooklyn-NY-11238/2079162285_zpid/"
+        }
+      ],
+      "contact_name": "Sharon Lev / Carl Ekroth, Douglas Elliman",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Fireplace. Price increased $200 on 12/6/26. Available 1/1/2027."
+    },
+    {
+      "address": "112 Washington Ave",
+      "unit": "2",
+      "price": 4750,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": "East and west exposures",
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Terrace",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/112-washington-avenue-brooklyn/2"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/112-Washington-Ave-APT-2-Brooklyn-NY-11205/2101254414_zpid/"
+        }
+      ],
+      "contact_name": "Jamaal Redon, Corcoran",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Three-family home. Central air. Available now."
+    },
+    {
+      "address": "38 Washington Ave",
+      "unit": "3A",
+      "price": 4195,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1250,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "unknown",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/200-flushing-avenue-brooklyn/3a"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/38-Washington-Ave-3A-Brooklyn-NY-11205/466833482_zpid/"
+        }
+      ],
+      "contact_name": "Ed Aydag, Mae Equities",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Mixed-use loft building near Flushing Ave. Available now."
+    },
+    {
+      "address": "507 Myrtle Ave",
+      "unit": "3F",
+      "price": 4600,
+      "net_effective": 4344,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/507-myrtle-avenue-brooklyn/3f"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/507-Myrtle-Ave-3F-Brooklyn-NY-11205/2098569819_zpid/"
+        }
+      ],
+      "contact_name": "Joya Kairouz, Corcoran",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Mixed-use building on Myrtle Ave. 1 month free on 18-month lease. Available now."
+    },
+    {
+      "address": "467 Waverly Ave",
+      "unit": "2",
+      "price": 6700,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1600,
+      "lat": null,
+      "lng": null,
+      "building_type": "brownstone",
+      "floor": "2",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "unknown",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/467-waverly-avenue-brooklyn/2"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/467-Waverly-Ave-2-Brooklyn-NY-11238/2110313131_zpid/"
+        }
+      ],
+      "contact_name": "Joan St Aubyn, Berkshire Hathaway HomeServices Hudson Valley Properties",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Duplex on 2nd and 3rd floors of a two-family brownstone. Total monthly price. Available now."
+    },
+    {
+      "address": "525 Clinton Ave",
+      "unit": "11A",
+      "price": 7095,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Balcony, terrace",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/the-collection/11a"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/525-Clinton-Ave-11A-Brooklyn-NY-11238/2097265848_zpid/"
+        }
+      ],
+      "contact_name": "Eli Levitin, StayBK LLC",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "13-story doorman building. Open house by appt Tue Dec 15 3-6 PM. Available now."
+    },
+    {
+      "address": "53 Irving Pl",
+      "unit": "4",
+      "price": 4950,
+      "net_effective": 4641,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": "West-facing windows",
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/53-irving-place-brooklyn/4"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/53-Irving-Pl-4-Brooklyn-NY-11238/345678657_zpid/"
+        }
+      ],
+      "contact_name": "Matt Carp, Platinum Forbes Global Properties",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Four-family home. 1 month free on 16-month lease. Open house Mon Dec 14 4:30-5:30 PM. Available now."
+    },
+    {
+      "address": "76 Clinton Ave",
+      "unit": "2B",
+      "price": 5700,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1120,
+      "lat": null,
+      "lng": null,
+      "building_type": "new_dev",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": false,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Shared roof deck",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/76-clinton-avenue-brooklyn/2b"
+        },
+        {
+          "site": "zillow",
+          "url": "https://www.zillow.com/homedetails/76-Clinton-Ave-2B-Brooklyn-NY-11205/467053267_zpid/"
+        }
+      ],
+      "contact_name": "Ivy Haus Inc",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Newly constructed boutique two-family building, virtual doorman. Available 1/15/2027."
+    },
+    {
+      "address": "97 Grand Ave",
+      "unit": "6",
+      "price": 4800,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "elevator",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": "Two private terraces",
+      "sources": [
+        {
+          "site": "streeteasy",
+          "url": "https://streeteasy.com/building/97-grand-avenue-brooklyn/6"
+        }
+      ],
+      "contact_name": "Alena Vladiminovna, Brighton Management",
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Pets allowed. Virtual doorman, garage parking. Available now. Zillow shows building at 2BR from $4,800+."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 5200,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "none",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-beautiful-bed-bath-in-prime/htv5ajRMZj2X9r5a1nojpm"
+        }
+      ],
+      "contact_name": "Sam",
+      "contact_phone": "929-355-7786",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist, posted 14 days ago; no address given. Near Clinton-Washington C and Franklin Ave."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 4500,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1600,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": "Private outdoor area",
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-bedroom-bathroom-level/g87YEhT1R1Gz35oNK7S7fV"
+        }
+      ],
+      "contact_name": null,
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist, owner post; 2-level unit near Pratt and Classon G. W/D in basement dedicated to unit. Heat and water included. Rent conditional on tenant acting as on-site contact person."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 5200,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "none",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-bright-spacious-apartment-on/mouX3uzXEtTjwyDyb5JZW8"
+        }
+      ],
+      "contact_name": null,
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist, posted 25 days ago; no address. Templated broker text similar to other $5,200 3BR posts; may duplicate."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 5200,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "none",
+      "dogs": "unknown",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-massive-clinton-hill-bedroom/9FyFaMbKktsGfrP33KccR7"
+        },
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-massive-clinton-hill-bedroom/moSGTCMxTemnRXdswwZH1u"
+        }
+      ],
+      "contact_name": "Amanda",
+      "contact_phone": "347-479-2829",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Two identical Craigslist posts merged; no address. Available now."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 5800,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "none",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-bright-spacious-clinton-hill/7Fe7iuWHTmFbTqxuZuDrXD"
+        }
+      ],
+      "contact_name": "Britney",
+      "contact_phone": "956-236-9032",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist, posted 29 days ago; no address."
+    },
+    {
+      "address": "Irving Pl near Putnam Ave",
+      "unit": "unknown",
+      "price": 5800,
+      "net_effective": null,
+      "beds": 3,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "none",
+      "dogs": "yes",
+      "broker_fee": 0,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-clinton-hill-large-bedroom/khuy77M2R9kaMtmmRdBfK8"
+        }
+      ],
+      "contact_name": "Zalman",
+      "contact_phone": "646-398-0149",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist; no fee; available Dec 15."
+    },
+    {
+      "address": "Irving Pl near Classon Ave",
+      "unit": "unknown",
+      "price": 6000,
+      "net_effective": null,
+      "beds": 4,
+      "baths": 1.5,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "building",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-sunkissed-bed-15-bath-apt-in/iMf4tNuhfQJnoWNGWpPvqa"
+        }
+      ],
+      "contact_name": null,
+      "contact_phone": "206-319-8023",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist; header says 1.5 baths, body says 2. Laundry in basement. Available now."
+    },
+    {
+      "address": "Lefferts Pl near Classon Ave",
+      "unit": "unknown",
+      "price": 5250,
+      "net_effective": 4922,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": true,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "building",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": "Shared rooftop",
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-spacious-bedroom-full-bath-in/kpBfNnsN7BGunAu8LBHomo"
+        }
+      ],
+      "contact_name": null,
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist; $5,250 gross, 0.75 month free on 12-month lease. Virtual doorman, rooftop; possibly a 127 Lefferts Pl unit. Likely east of Classon."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 6200,
+      "net_effective": null,
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "18",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "in_unit",
+      "dogs": "yes",
+      "broker_fee": null,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-sun-drenched-2b1b-in-prime/inrSVLzo66Y5MZvy52QG3b"
+        }
+      ],
+      "contact_name": null,
+      "contact_phone": null,
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist lease takeover by current tenant, corner unit on 18th floor, full-service building with pool; 3 min to Clinton-Washington C. Available Jan 1, 2027. Possibly The Axel (545 Vanderbilt); building not stated."
+    },
+    {
+      "address": "unknown",
+      "unit": "unknown",
+      "price": 6199,
+      "net_effective": null,
+      "beds": 4,
+      "baths": 2,
+      "sqft": null,
+      "lat": null,
+      "lng": null,
+      "building_type": "unknown",
+      "floor": "unknown",
+      "year_built": null,
+      "south_of_myrtle": null,
+      "on_park_ave": false,
+      "light": null,
+      "ceilings": null,
+      "laundry": "building",
+      "dogs": "unknown",
+      "broker_fee": 0,
+      "outdoor": null,
+      "sources": [
+        {
+          "site": "craigslist",
+          "url": "https://www.craigslist.org/view/d/brooklyn-insane-bed-bath-clinton-hill/dUV4KWHhhBxLiK97n9ZpTY"
+        }
+      ],
+      "contact_name": "Dan",
+      "contact_phone": "929-969-5642",
+      "contact_email": null,
+      "photo_url": null,
+      "notes": "Craigslist; title says Clinton Hill but location tag says Bushwick; no address. Verify location."
+    }
+  ]
+}
